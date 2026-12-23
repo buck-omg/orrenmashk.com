@@ -94,6 +94,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .video{width:100%;aspect-ratio:16/9;background:#000}
 .note{font-size:.95rem;color:var(--soft)}.dark .note{color:#b9bdc0}
 
+.next{padding-left:1.3em}.next li{padding-left:6px}.next li+li{margin-top:8px}
+
 /* weather map */
 .wx{display:grid;grid-template-columns:1.7fr 1fr;gap:32px 48px;align-items:start}
 .map svg{display:block;width:100%;height:auto;overflow:visible}
