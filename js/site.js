@@ -31,19 +31,12 @@
     });
   });
 
-  // Red cell view: the plan first, then the ways around it
-  $$('.gap').forEach(g => {
-    const sw = $('.sw', g), list = $('.finds', g);
-    const view = v => { g.dataset.view = v; $$('button', sw).forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); };
-    const pick = k => {
-      if (k) g.dataset.on = k; else delete g.dataset.on;
-      $$('[data-g]', g).forEach(n => n.classList.toggle('on', n.dataset.g === k));
-      $$('button', list).forEach(b => b.setAttribute('aria-expanded', b.closest('li').dataset.g === k));
-    };
-    $$('li h3', list).forEach(h => { const b = document.createElement('button'); b.type = 'button'; b.textContent = h.textContent; h.replaceChildren(b); });
-    list.classList.add('live'); sw.hidden = false; view('plan'); pick();
-    sw.addEventListener('click', e => { const v = e.target.dataset.v; if (v) { view(v); pick(); } });
-    list.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.closest('li').dataset.g; view('red'); pick(g.dataset.on === k ? null : k); });
+  // Worked example: each heading shows its pass over the same model
+  $$('.scan').forEach(g => {
+    const items = $$('.passes li', g);
+    const show = k => { g.dataset.step = k; items.forEach(l => { const on = l.dataset.s === k; l.classList.toggle('on', on); $('button', l).setAttribute('aria-pressed', on); }); $$('.view img', g).forEach(i => { i.loading = 'eager'; i.setAttribute('aria-hidden', i.dataset.s !== k); }); };
+    items.forEach(l => { const h = $('h3', l), b = document.createElement('button'); b.type = 'button'; b.textContent = h.textContent; h.replaceChildren(b); l.classList.add('live'); l.style.cursor = 'pointer'; l.addEventListener('click', () => show(l.dataset.s)); });
+    show('1');
   });
 
   // National Weather Service alerts: one national read colors the map, then each state is a lookup
