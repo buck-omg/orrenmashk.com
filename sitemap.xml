@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://orrenmashk.com/</loc></url>
-  <url><loc>https://orrenmashk.com/pages/capabilities.html</loc></url>
-  <url><loc>https://orrenmashk.com/pages/disaster-response.html</loc></url>
-  <url><loc>https://orrenmashk.com/pages/government.html</loc></url>
-  <url><loc>https://orrenmashk.com/pages/operators.html</loc></url>
-  <url><loc>https://orrenmashk.com/pages/about.html</loc></url>
-  <url><loc>https://orrenmashk.com/pages/threat-red-team.html</loc></url>
-  <url><loc>https://orrenmashk.com/pages/contact.html</loc></url>
+  <url><loc>https://orrenmashk.com/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/red-cell.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/counter-uas-training.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/advisory.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/disaster-response.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/government.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/about.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/capability-statement.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/operators.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://orrenmashk.com/pages/contact.html</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
